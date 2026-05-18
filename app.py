@@ -367,7 +367,8 @@ if not st.session_state.product_saved:
 # TABS
 # ══════════════════════════════════════════════════════════════════════════════
 
-tab1, tab2, tab3 = st.tabs(["📡 Community Scanner", "🔍 Competitor Detector", "📝 Activity Log"])
+tab1, tab3 = st.tabs(["📡 Community Scanner", "📝 Activity Log"])
+# tab2 (Competitor Detector) hidden — documented in Module 2
 
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -512,9 +513,10 @@ with tab1:
 
 
 # ══════════════════════════════════════════════════════════════════════════════
-# TAB 2 — COMPETITOR DETECTOR
+# TAB 2 — COMPETITOR DETECTOR (hidden — Module 2)
 # ══════════════════════════════════════════════════════════════════════════════
-with tab2:
+if False:  # hidden until Module 2 — change to 'with tab2:' to restore
+  if True:
     col_title, col_btn = st.columns([4, 1])
     with col_title:
         st.markdown("**Find competing and adjacent products across Etsy, Gumroad, GitHub, and the web.**")
